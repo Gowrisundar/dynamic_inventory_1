@@ -1,0 +1,418 @@
+2025-08-04T11:21:42.893296+00:00 INFO 'ansible_navigator.setup_logger' New ansible-navigator instance, logging initialized
+2025-08-04T11:21:42.893734+00:00 INFO 'ansible_navigator.setup_logger' New ansible-runner instance, logging initialized
+2025-08-04T11:21:42.893790+00:00 DEBUG 'ansible_navigator.main' ansible-builder==1.1.0 /usr/lib/python3.9/site-packages
+2025-08-04T11:21:42.893817+00:00 DEBUG 'ansible_navigator.main' ansible-core==2.13.4 /usr/lib/python3.9/site-packages
+2025-08-04T11:21:42.893839+00:00 DEBUG 'ansible_navigator.main' ansible-navigator==2.1.0 /usr/lib/python3.9/site-packages
+2025-08-04T11:21:42.893860+00:00 DEBUG 'ansible_navigator.main' ansible-runner==2.2.1 /usr/lib/python3.9/site-packages
+2025-08-04T11:21:42.893879+00:00 DEBUG 'ansible_navigator.main' attrs==21.4.0 /usr/lib/python3.9/site-packages
+2025-08-04T11:21:42.893898+00:00 DEBUG 'ansible_navigator.main' bindep==2.10.2 /usr/lib/python3.9/site-packages
+2025-08-04T11:21:42.893917+00:00 DEBUG 'ansible_navigator.main' cffi==1.14.3 /usr/lib64/python3.9/site-packages
+2025-08-04T11:21:42.893936+00:00 DEBUG 'ansible_navigator.main' cryptography==3.3.1 /usr/lib64/python3.9/site-packages
+2025-08-04T11:21:42.893954+00:00 DEBUG 'ansible_navigator.main' distro==1.6.0 /usr/lib/python3.9/site-packages
+2025-08-04T11:21:42.893973+00:00 DEBUG 'ansible_navigator.main' docutils==0.16 /usr/lib/python3.9/site-packages
+2025-08-04T11:21:42.893991+00:00 DEBUG 'ansible_navigator.main' idna==2.10 /usr/lib/python3.9/site-packages
+2025-08-04T11:21:42.894010+00:00 DEBUG 'ansible_navigator.main' importlib-metadata==4.10.1 /usr/lib/python3.9/site-packages
+2025-08-04T11:21:42.894028+00:00 DEBUG 'ansible_navigator.main' jinja2==3.0.3 /usr/lib/python3.9/site-packages
+2025-08-04T11:21:42.894047+00:00 DEBUG 'ansible_navigator.main' jsonschema==4.6.0 /usr/lib/python3.9/site-packages
+2025-08-04T11:21:42.894065+00:00 DEBUG 'ansible_navigator.main' lockfile==0.12.2 /usr/lib/python3.9/site-packages
+2025-08-04T11:21:42.894083+00:00 DEBUG 'ansible_navigator.main' markupsafe==2.1.0 /usr/lib64/python3.9/site-packages
+2025-08-04T11:21:42.894102+00:00 DEBUG 'ansible_navigator.main' onigurumacffi==1.1.0 /usr/lib64/python3.9/site-packages
+2025-08-04T11:21:42.894121+00:00 DEBUG 'ansible_navigator.main' packaging==21.3 /usr/lib/python3.9/site-packages
+2025-08-04T11:21:42.894176+00:00 DEBUG 'ansible_navigator.main' parsley==1.3 /usr/lib/python3.9/site-packages
+2025-08-04T11:21:42.894196+00:00 DEBUG 'ansible_navigator.main' pbr==5.8.1 /usr/lib/python3.9/site-packages
+2025-08-04T11:21:42.894215+00:00 DEBUG 'ansible_navigator.main' pexpect==4.8.0 /usr/lib/python3.9/site-packages
+2025-08-04T11:21:42.894233+00:00 DEBUG 'ansible_navigator.main' pip==20.2.4 /usr/lib/python3.9/site-packages
+2025-08-04T11:21:42.894252+00:00 DEBUG 'ansible_navigator.main' ply==3.11 /usr/lib/python3.9/site-packages
+2025-08-04T11:21:42.894270+00:00 DEBUG 'ansible_navigator.main' ptyprocess==0.6.0 /usr/lib/python3.9/site-packages
+2025-08-04T11:21:42.894289+00:00 DEBUG 'ansible_navigator.main' pycparser==2.20 /usr/lib/python3.9/site-packages
+2025-08-04T11:21:42.894307+00:00 DEBUG 'ansible_navigator.main' pyparsing==2.4.7 /usr/lib/python3.9/site-packages
+2025-08-04T11:21:42.894325+00:00 DEBUG 'ansible_navigator.main' pyrsistent==0.18.1 /usr/lib64/python3.9/site-packages
+2025-08-04T11:21:42.894344+00:00 DEBUG 'ansible_navigator.main' python-daemon==2.3.0 /usr/lib/python3.9/site-packages
+2025-08-04T11:21:42.894362+00:00 DEBUG 'ansible_navigator.main' pyyaml==5.4.1 /usr/lib64/python3.9/site-packages
+2025-08-04T11:21:42.894381+00:00 DEBUG 'ansible_navigator.main' requirements-parser==0.2.0 /usr/lib/python3.9/site-packages
+2025-08-04T11:21:42.894399+00:00 DEBUG 'ansible_navigator.main' resolvelib==0.5.4 /usr/lib/python3.9/site-packages
+2025-08-04T11:21:42.894417+00:00 DEBUG 'ansible_navigator.main' setuptools==50.3.2 /usr/lib/python3.9/site-packages
+2025-08-04T11:21:42.894435+00:00 DEBUG 'ansible_navigator.main' six==1.15.0 /usr/lib/python3.9/site-packages
+2025-08-04T11:21:42.894454+00:00 DEBUG 'ansible_navigator.main' typing-extensions==3.10.0.2 /usr/lib/python3.9/site-packages
+2025-08-04T11:21:42.894477+00:00 DEBUG 'ansible_navigator.main' zipp==3.4.0 /usr/lib/python3.9/site-packages
+2025-08-04T11:21:42.894498+00:00 DEBUG 'ansible_navigator.main' Share directory '/usr/lib/python3.9/share/ansible_navigator' not found (development path)
+2025-08-04T11:21:42.894517+00:00 DEBUG 'ansible_navigator.main' Share directory '/home/student/.local/share/ansible_navigator' not found (userbase)
+2025-08-04T11:21:42.894535+00:00 DEBUG 'ansible_navigator.main' Share directory '/usr/share/ansible_navigator' found (sys.prefix)
+2025-08-04T11:21:42.894555+00:00 DEBUG 'ansible_navigator.main' Default collection_doc_cache_path set to: /home/student/.cache/ansible-navigator/collection_doc_cache.db
+2025-08-04T11:21:42.894593+00:00 DEBUG 'ansible_navigator.main' EDITOR environment variable not set
+2025-08-04T11:21:42.894613+00:00 DEBUG 'ansible_navigator.main' Default editor_command set to: vi +{line_number} {filename}
+2025-08-04T11:21:42.894633+00:00 DEBUG 'ansible_navigator.main' No config file set by ANSIBLE_NAVIGATOR_CONFIG
+2025-08-04T11:21:42.894653+00:00 DEBUG 'ansible_navigator.main' Looking in /home/student
+2025-08-04T11:21:42.894674+00:00 DEBUG 'ansible_navigator.main' Looking for '/home/student/.ansible-navigator.yml', '/home/student/.ansible-navigator.yaml' and '/home/student/.ansible-navigator.json'
+2025-08-04T11:21:42.894695+00:00 DEBUG 'ansible_navigator.main' Found 0: 
+2025-08-04T11:21:42.894716+00:00 DEBUG 'ansible_navigator.main' Looking in /home/student/dynamic_inventory_1
+2025-08-04T11:21:42.894737+00:00 DEBUG 'ansible_navigator.main' Looking for '/home/student/dynamic_inventory_1/ansible-navigator.yml', '/home/student/dynamic_inventory_1/ansible-navigator.yaml' and '/home/student/dynamic_inventory_1/ansible-navigator.json'
+2025-08-04T11:21:42.894758+00:00 DEBUG 'ansible_navigator.main' Found 0: 
+2025-08-04T11:21:42.894778+00:00 DEBUG 'ansible_navigator.main' All found 0: 
+2025-08-04T11:21:42.894809+00:00 DEBUG 'ansible_navigator.main' Using: None
+2025-08-04T11:21:42.894829+00:00 DEBUG 'ansible_navigator.main' No valid settings file found, using all default values for settings.
+2025-08-04T11:21:42.894848+00:00 DEBUG 'ansible_navigator.main' Command provided: 'run -i free-ldap.py --graph --ee ee-supported-rhel8 --pp missing -m stdout'
+2025-08-04T11:21:42.894883+00:00 DEBUG 'ansible_navigator.main' EE support disabled: using 'ansible --version' for 'ansible.cfg'
+2025-08-04T11:21:42.894903+00:00 DEBUG 'ansible_navigator.main' ansible --version stdout: 'ansible [core 2.13.4]
+  config file = /home/student/dynamic_inventory_1/ansible.cfg
+  configured module search path = ['/home/student/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /usr/lib/python3.9/site-packages/ansible
+  ansible collection location = /home/student/dynamic_inventory_1/collections:/usr/share/ansible/collections:/home/student/collections
+  executable location = /bin/ansible
+  python version = 3.9.7 (default, Sep 13 2021, 08:18:39) [GCC 8.5.0 20210514 (Red Hat 8.5.0-3)]
+  jinja version = 3.0.3
+  libyaml = True
+'
+2025-08-04T11:21:42.894925+00:00 DEBUG 'ansible_navigator.main' Completed post processing for ansible_runner_artifact_dir. (changed=False)
+2025-08-04T11:21:42.894944+00:00 DEBUG 'ansible_navigator.main' Completed post processing for ansible_runner_rotate_artifacts_count. (changed=False)
+2025-08-04T11:21:42.894964+00:00 DEBUG 'ansible_navigator.main' Completed post processing for ansible_runner_timeout. (changed=False)
+2025-08-04T11:21:42.894984+00:00 DEBUG 'ansible_navigator.main' Completed post processing for cmdline. (changed=False)
+2025-08-04T11:21:42.895003+00:00 DEBUG 'ansible_navigator.main' Completed post processing for collection_doc_cache_path. (changed=False)
+2025-08-04T11:21:42.895022+00:00 DEBUG 'ansible_navigator.main' Completed post processing for container_engine. (changed=True)
+2025-08-04T11:21:42.895042+00:00 DEBUG 'ansible_navigator.main'  before: 'auto'
+2025-08-04T11:21:42.895061+00:00 DEBUG 'ansible_navigator.main'  after: 'podman'
+2025-08-04T11:21:42.895084+00:00 DEBUG 'ansible_navigator.main' Completed post processing for container_options. (changed=False)
+2025-08-04T11:21:42.895104+00:00 DEBUG 'ansible_navigator.main' Completed post processing for display_color. (changed=False)
+2025-08-04T11:21:42.895124+00:00 INFO 'ansible_navigator.main' ansible-playbook found at /bin/ansible-playbook
+2025-08-04T11:21:42.895144+00:00 DEBUG 'ansible_navigator.main' Completed post processing for execution_environment. (changed=False)
+2025-08-04T11:21:42.895179+00:00 DEBUG 'ansible_navigator.main' Completed post processing for execution_environment_image. (changed=False)
+2025-08-04T11:21:42.895203+00:00 DEBUG 'ansible_navigator.main' Completed post processing for help_builder. (changed=False)
+2025-08-04T11:21:42.895223+00:00 DEBUG 'ansible_navigator.main' Completed post processing for help_config. (changed=False)
+2025-08-04T11:21:42.895243+00:00 DEBUG 'ansible_navigator.main' Completed post processing for help_doc. (changed=False)
+2025-08-04T11:21:42.895263+00:00 DEBUG 'ansible_navigator.main' Completed post processing for help_inventory. (changed=False)
+2025-08-04T11:21:42.895283+00:00 DEBUG 'ansible_navigator.main' Completed post processing for help_playbook. (changed=False)
+2025-08-04T11:21:42.895302+00:00 DEBUG 'ansible_navigator.main' Completed post processing for images_details. (changed=False)
+2025-08-04T11:21:42.895322+00:00 DEBUG 'ansible_navigator.main' Completed post processing for inventory. (changed=True)
+2025-08-04T11:21:42.895341+00:00 DEBUG 'ansible_navigator.main'  before: '[['free-ldap.py']]'
+2025-08-04T11:21:42.895360+00:00 DEBUG 'ansible_navigator.main'  after: '['/home/student/dynamic_inventory_1/free-ldap.py']'
+2025-08-04T11:21:42.895380+00:00 DEBUG 'ansible_navigator.main' Completed post processing for inventory_column. (changed=False)
+2025-08-04T11:21:42.895399+00:00 DEBUG 'ansible_navigator.main' Completed post processing for log_file. (changed=False)
+2025-08-04T11:21:42.895418+00:00 DEBUG 'ansible_navigator.main' Completed post processing for pass_environment_variable. (changed=False)
+2025-08-04T11:21:42.895438+00:00 DEBUG 'ansible_navigator.main' Completed post processing for playbook. (changed=False)
+2025-08-04T11:21:42.895458+00:00 DEBUG 'ansible_navigator.main' Completed post processing for playbook_artifact_replay. (changed=False)
+2025-08-04T11:21:42.895477+00:00 DEBUG 'ansible_navigator.main' Completed post processing for playbook_artifact_save_as. (changed=False)
+2025-08-04T11:21:42.895496+00:00 DEBUG 'ansible_navigator.main' Completed post processing for plugin_name. (changed=False)
+2025-08-04T11:21:42.895515+00:00 DEBUG 'ansible_navigator.main' Completed post processing for pull_arguments. (changed=False)
+2025-08-04T11:21:42.895535+00:00 DEBUG 'ansible_navigator.main' Completed post processing for set_environment_variable. (changed=False)
+2025-08-04T11:21:42.895554+00:00 DEBUG 'ansible_navigator.main' Completed post processing for settings_effective. (changed=False)
+2025-08-04T11:21:42.895573+00:00 DEBUG 'ansible_navigator.main' Completed post processing for settings_sample. (changed=False)
+2025-08-04T11:21:42.895592+00:00 DEBUG 'ansible_navigator.main' Completed post processing for settings_schema. (changed=False)
+2025-08-04T11:21:42.895611+00:00 DEBUG 'ansible_navigator.main' Completed post processing for settings_sources. (changed=False)
+2025-08-04T11:21:42.895631+00:00 DEBUG 'ansible_navigator.main' Completed post processing for time_zone. (changed=False)
+2025-08-04T11:21:42.895650+00:00 DEBUG 'ansible_navigator.main' Completed post processing for execution_environment_volume_mounts. (changed=False)
+2025-08-04T11:21:42.895669+00:00 DEBUG 'ansible_navigator.main' Completed post processing for mode. (changed=False)
+2025-08-04T11:21:42.895704+00:00 WARNING 'ansible_navigator.main' Configuration errors encountered, rolling back to previous configuration.
+2025-08-04T11:21:42.895722+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: ansible_runner_artifact_dir = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.895758+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: ansible_runner_rotate_artifacts_count = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.895781+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: ansible_runner_timeout = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.895802+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: app = 'run' (str/Command line)
+2025-08-04T11:21:42.895836+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: cmdline = '['--graph']' (list/Command line)
+2025-08-04T11:21:42.895854+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: collection_doc_cache_path = '/home/student/.cache/ansible-navigator/collection_doc_cache.db' (str/Defaults)
+2025-08-04T11:21:42.895873+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: config = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.895891+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: container_engine = 'podman' (str/Automatically determined)
+2025-08-04T11:21:42.895910+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: container_options = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.895928+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: display_color = 'True' (bool/Defaults)
+2025-08-04T11:21:42.895946+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: editor_command = 'vi +{line_number} {filename}' (str/Defaults)
+2025-08-04T11:21:42.895965+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: editor_console = 'True' (bool/Defaults)
+2025-08-04T11:21:42.895983+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: exec_command = '/bin/bash' (str/Defaults)
+2025-08-04T11:21:42.896001+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: exec_shell = 'True' (bool/Defaults)
+2025-08-04T11:21:42.896019+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: execution_environment = 'ee-supported-rhel8' (str/Command line)
+2025-08-04T11:21:42.896038+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: execution_environment_image = 'registry.redhat.io/ansible-automation-platform-22/ee-supported-rhel8:latest' (str/Defaults)
+2025-08-04T11:21:42.896056+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: execution_environment_volume_mounts = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.896075+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: help_builder = 'False' (bool/Defaults)
+2025-08-04T11:21:42.896093+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: help_config = 'False' (bool/Defaults)
+2025-08-04T11:21:42.896111+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: help_doc = 'False' (bool/Defaults)
+2025-08-04T11:21:42.896129+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: help_inventory = 'False' (bool/Defaults)
+2025-08-04T11:21:42.896147+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: help_playbook = 'False' (bool/Defaults)
+2025-08-04T11:21:42.896177+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: images_details = '['everything']' (list/Defaults)
+2025-08-04T11:21:42.896199+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: inventory = '['/home/student/dynamic_inventory_1/free-ldap.py']' (list/Command line)
+2025-08-04T11:21:42.896217+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: inventory_column = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.896235+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: lint_config = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.896253+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: lintables = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.896272+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: log_append = 'True' (bool/Defaults)
+2025-08-04T11:21:42.896290+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: log_file = '/home/student/dynamic_inventory_1/ansible-navigator.log' (str/Defaults)
+2025-08-04T11:21:42.896308+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: log_level = 'warning' (str/Defaults)
+2025-08-04T11:21:42.896326+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: mode = 'stdout' (str/Command line)
+2025-08-04T11:21:42.896345+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: osc4 = 'True' (bool/Defaults)
+2025-08-04T11:21:42.896365+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: pass_environment_variable = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.896384+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: playbook = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.896402+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: playbook_artifact_enable = 'True' (bool/Defaults)
+2025-08-04T11:21:42.896420+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: playbook_artifact_replay = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.896438+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: playbook_artifact_save_as = '{playbook_dir}/{playbook_name}-artifact-{time_stamp}.json' (str/Defaults)
+2025-08-04T11:21:42.896456+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: plugin_name = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.896475+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: plugin_type = 'module' (str/Defaults)
+2025-08-04T11:21:42.896493+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: pull_arguments = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.896511+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: pull_policy = 'missing' (str/Command line)
+2025-08-04T11:21:42.896529+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: set_environment_variable = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.896548+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: settings_effective = 'False' (bool/Defaults)
+2025-08-04T11:21:42.896566+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: settings_sample = 'False' (bool/Defaults)
+2025-08-04T11:21:42.896584+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: settings_schema = 'json' (str/Defaults)
+2025-08-04T11:21:42.896602+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: settings_sources = 'False' (bool/Defaults)
+2025-08-04T11:21:42.896621+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: time_zone = 'UTC' (str/Defaults)
+2025-08-04T11:21:42.896657+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: workdir = '/home/student/dynamic_inventory_1' (str/Defaults)
+2025-08-04T11:21:42.896676+00:00 DEBUG 'ansible_navigator.main' After rollback: ansible_runner_artifact_dir = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.896699+00:00 DEBUG 'ansible_navigator.main' After rollback: ansible_runner_rotate_artifacts_count = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.896728+00:00 DEBUG 'ansible_navigator.main' After rollback: ansible_runner_timeout = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.896756+00:00 DEBUG 'ansible_navigator.main' After rollback: app = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.896786+00:00 DEBUG 'ansible_navigator.main' After rollback: cmdline = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.896808+00:00 DEBUG 'ansible_navigator.main' After rollback: collection_doc_cache_path = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.896828+00:00 DEBUG 'ansible_navigator.main' After rollback: config = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.896848+00:00 DEBUG 'ansible_navigator.main' After rollback: container_engine = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.896867+00:00 DEBUG 'ansible_navigator.main' After rollback: container_options = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.896886+00:00 DEBUG 'ansible_navigator.main' After rollback: display_color = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.896905+00:00 DEBUG 'ansible_navigator.main' After rollback: editor_command = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.896924+00:00 DEBUG 'ansible_navigator.main' After rollback: editor_console = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.896943+00:00 DEBUG 'ansible_navigator.main' After rollback: exec_command = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.896962+00:00 DEBUG 'ansible_navigator.main' After rollback: exec_shell = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.896982+00:00 DEBUG 'ansible_navigator.main' After rollback: execution_environment = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.897012+00:00 DEBUG 'ansible_navigator.main' After rollback: execution_environment_image = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.897042+00:00 DEBUG 'ansible_navigator.main' After rollback: execution_environment_volume_mounts = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.897066+00:00 DEBUG 'ansible_navigator.main' After rollback: help_builder = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.897086+00:00 DEBUG 'ansible_navigator.main' After rollback: help_config = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.897105+00:00 DEBUG 'ansible_navigator.main' After rollback: help_doc = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.897125+00:00 DEBUG 'ansible_navigator.main' After rollback: help_inventory = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.897157+00:00 DEBUG 'ansible_navigator.main' After rollback: help_playbook = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.897188+00:00 DEBUG 'ansible_navigator.main' After rollback: images_details = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.897208+00:00 DEBUG 'ansible_navigator.main' After rollback: inventory = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.897227+00:00 DEBUG 'ansible_navigator.main' After rollback: inventory_column = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.897246+00:00 DEBUG 'ansible_navigator.main' After rollback: lint_config = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.897265+00:00 DEBUG 'ansible_navigator.main' After rollback: lintables = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.897285+00:00 DEBUG 'ansible_navigator.main' After rollback: log_append = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.897304+00:00 DEBUG 'ansible_navigator.main' After rollback: log_file = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.897323+00:00 DEBUG 'ansible_navigator.main' After rollback: log_level = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.897342+00:00 DEBUG 'ansible_navigator.main' After rollback: mode = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.897362+00:00 DEBUG 'ansible_navigator.main' After rollback: osc4 = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.897381+00:00 DEBUG 'ansible_navigator.main' After rollback: pass_environment_variable = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.897400+00:00 DEBUG 'ansible_navigator.main' After rollback: playbook = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.897419+00:00 DEBUG 'ansible_navigator.main' After rollback: playbook_artifact_enable = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.897439+00:00 DEBUG 'ansible_navigator.main' After rollback: playbook_artifact_replay = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.897458+00:00 DEBUG 'ansible_navigator.main' After rollback: playbook_artifact_save_as = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.897477+00:00 DEBUG 'ansible_navigator.main' After rollback: plugin_name = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.897496+00:00 DEBUG 'ansible_navigator.main' After rollback: plugin_type = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.897515+00:00 DEBUG 'ansible_navigator.main' After rollback: pull_arguments = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.897534+00:00 DEBUG 'ansible_navigator.main' After rollback: pull_policy = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.897554+00:00 DEBUG 'ansible_navigator.main' After rollback: set_environment_variable = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.897573+00:00 DEBUG 'ansible_navigator.main' After rollback: settings_effective = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.897592+00:00 DEBUG 'ansible_navigator.main' After rollback: settings_sample = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.897611+00:00 DEBUG 'ansible_navigator.main' After rollback: settings_schema = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.897630+00:00 DEBUG 'ansible_navigator.main' After rollback: settings_sources = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.897650+00:00 DEBUG 'ansible_navigator.main' After rollback: time_zone = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.897675+00:00 DEBUG 'ansible_navigator.main' After rollback: workdir = 'Not set' (Constants/Not set)
+2025-08-04T11:21:42.897695+00:00 DEBUG 'ansible_navigator.main' Configuration rollback complete.
+2025-08-04T11:21:42.897727+00:00 DEBUG 'ansible_navigator.main' Collection doc cache not mounted
+2025-08-04T11:21:42.897762+00:00 WARNING 'ansible_navigator.main' Issues were found while applying the settings.
+2025-08-04T11:21:42.897787+00:00 INFO 'ansible_navigator.main' Command provided: 'run -i free-ldap.py --graph --ee ee-supported-rhel8 --pp missing -m stdout'
+2025-08-04T11:21:42.897814+00:00 ERROR 'ansible_navigator.main' A playbook is required when using the run subcommand
+2025-08-04T11:21:42.897836+00:00 INFO 'ansible_navigator.main' Try again with 'run <playbook name>'
+2025-08-04T11:21:42.897856+00:00 ERROR 'ansible_navigator.main' The setting 'execution-environment' must be one of 'true' or 'false', but set as 'ee-supported-rhel8'. (Command line)
+2025-08-04T11:21:42.897877+00:00 INFO 'ansible_navigator.main' Try again with '--ee true' or '--ee false'
+2025-08-04T11:21:42.897898+00:00 INFO 'ansible_navigator.main' Configuration failed, using default log file location. (/home/student/dynamic_inventory_1/ansible-navigator.log) Log level set to debug
+2025-08-04T11:21:42.897919+00:00 INFO 'ansible_navigator.main' Review the hints and log file to see what went wrong.
+2025-08-04T11:23:08.952533+00:00 INFO 'ansible_navigator.setup_logger' New ansible-navigator instance, logging initialized
+2025-08-04T11:23:08.952969+00:00 INFO 'ansible_navigator.setup_logger' New ansible-runner instance, logging initialized
+2025-08-04T11:23:08.953022+00:00 DEBUG 'ansible_navigator.main' ansible-builder==1.1.0 /usr/lib/python3.9/site-packages
+2025-08-04T11:23:08.953051+00:00 DEBUG 'ansible_navigator.main' ansible-core==2.13.4 /usr/lib/python3.9/site-packages
+2025-08-04T11:23:08.953075+00:00 DEBUG 'ansible_navigator.main' ansible-navigator==2.1.0 /usr/lib/python3.9/site-packages
+2025-08-04T11:23:08.953096+00:00 DEBUG 'ansible_navigator.main' ansible-runner==2.2.1 /usr/lib/python3.9/site-packages
+2025-08-04T11:23:08.953117+00:00 DEBUG 'ansible_navigator.main' attrs==21.4.0 /usr/lib/python3.9/site-packages
+2025-08-04T11:23:08.953155+00:00 DEBUG 'ansible_navigator.main' bindep==2.10.2 /usr/lib/python3.9/site-packages
+2025-08-04T11:23:08.953176+00:00 DEBUG 'ansible_navigator.main' cffi==1.14.3 /usr/lib64/python3.9/site-packages
+2025-08-04T11:23:08.953197+00:00 DEBUG 'ansible_navigator.main' cryptography==3.3.1 /usr/lib64/python3.9/site-packages
+2025-08-04T11:23:08.953226+00:00 DEBUG 'ansible_navigator.main' distro==1.6.0 /usr/lib/python3.9/site-packages
+2025-08-04T11:23:08.953246+00:00 DEBUG 'ansible_navigator.main' docutils==0.16 /usr/lib/python3.9/site-packages
+2025-08-04T11:23:08.953266+00:00 DEBUG 'ansible_navigator.main' idna==2.10 /usr/lib/python3.9/site-packages
+2025-08-04T11:23:08.953285+00:00 DEBUG 'ansible_navigator.main' importlib-metadata==4.10.1 /usr/lib/python3.9/site-packages
+2025-08-04T11:23:08.953305+00:00 DEBUG 'ansible_navigator.main' jinja2==3.0.3 /usr/lib/python3.9/site-packages
+2025-08-04T11:23:08.953325+00:00 DEBUG 'ansible_navigator.main' jsonschema==4.6.0 /usr/lib/python3.9/site-packages
+2025-08-04T11:23:08.953345+00:00 DEBUG 'ansible_navigator.main' lockfile==0.12.2 /usr/lib/python3.9/site-packages
+2025-08-04T11:23:08.953364+00:00 DEBUG 'ansible_navigator.main' markupsafe==2.1.0 /usr/lib64/python3.9/site-packages
+2025-08-04T11:23:08.953384+00:00 DEBUG 'ansible_navigator.main' onigurumacffi==1.1.0 /usr/lib64/python3.9/site-packages
+2025-08-04T11:23:08.953403+00:00 DEBUG 'ansible_navigator.main' packaging==21.3 /usr/lib/python3.9/site-packages
+2025-08-04T11:23:08.953423+00:00 DEBUG 'ansible_navigator.main' parsley==1.3 /usr/lib/python3.9/site-packages
+2025-08-04T11:23:08.953442+00:00 DEBUG 'ansible_navigator.main' pbr==5.8.1 /usr/lib/python3.9/site-packages
+2025-08-04T11:23:08.953461+00:00 DEBUG 'ansible_navigator.main' pexpect==4.8.0 /usr/lib/python3.9/site-packages
+2025-08-04T11:23:08.953481+00:00 DEBUG 'ansible_navigator.main' pip==20.2.4 /usr/lib/python3.9/site-packages
+2025-08-04T11:23:08.953509+00:00 DEBUG 'ansible_navigator.main' ply==3.11 /usr/lib/python3.9/site-packages
+2025-08-04T11:23:08.953529+00:00 DEBUG 'ansible_navigator.main' ptyprocess==0.6.0 /usr/lib/python3.9/site-packages
+2025-08-04T11:23:08.953548+00:00 DEBUG 'ansible_navigator.main' pycparser==2.20 /usr/lib/python3.9/site-packages
+2025-08-04T11:23:08.953568+00:00 DEBUG 'ansible_navigator.main' pyparsing==2.4.7 /usr/lib/python3.9/site-packages
+2025-08-04T11:23:08.953587+00:00 DEBUG 'ansible_navigator.main' pyrsistent==0.18.1 /usr/lib64/python3.9/site-packages
+2025-08-04T11:23:08.953606+00:00 DEBUG 'ansible_navigator.main' python-daemon==2.3.0 /usr/lib/python3.9/site-packages
+2025-08-04T11:23:08.953625+00:00 DEBUG 'ansible_navigator.main' pyyaml==5.4.1 /usr/lib64/python3.9/site-packages
+2025-08-04T11:23:08.953645+00:00 DEBUG 'ansible_navigator.main' requirements-parser==0.2.0 /usr/lib/python3.9/site-packages
+2025-08-04T11:23:08.953664+00:00 DEBUG 'ansible_navigator.main' resolvelib==0.5.4 /usr/lib/python3.9/site-packages
+2025-08-04T11:23:08.953683+00:00 DEBUG 'ansible_navigator.main' setuptools==50.3.2 /usr/lib/python3.9/site-packages
+2025-08-04T11:23:08.953703+00:00 DEBUG 'ansible_navigator.main' six==1.15.0 /usr/lib/python3.9/site-packages
+2025-08-04T11:23:08.953723+00:00 DEBUG 'ansible_navigator.main' typing-extensions==3.10.0.2 /usr/lib/python3.9/site-packages
+2025-08-04T11:23:08.953742+00:00 DEBUG 'ansible_navigator.main' zipp==3.4.0 /usr/lib/python3.9/site-packages
+2025-08-04T11:23:08.953764+00:00 DEBUG 'ansible_navigator.main' Share directory '/usr/lib/python3.9/share/ansible_navigator' not found (development path)
+2025-08-04T11:23:08.953784+00:00 DEBUG 'ansible_navigator.main' Share directory '/home/student/.local/share/ansible_navigator' not found (userbase)
+2025-08-04T11:23:08.953806+00:00 DEBUG 'ansible_navigator.main' Share directory '/usr/share/ansible_navigator' found (sys.prefix)
+2025-08-04T11:23:08.953834+00:00 DEBUG 'ansible_navigator.main' Default collection_doc_cache_path set to: /home/student/.cache/ansible-navigator/collection_doc_cache.db
+2025-08-04T11:23:08.953864+00:00 DEBUG 'ansible_navigator.main' EDITOR environment variable not set
+2025-08-04T11:23:08.953886+00:00 DEBUG 'ansible_navigator.main' Default editor_command set to: vi +{line_number} {filename}
+2025-08-04T11:23:08.953905+00:00 DEBUG 'ansible_navigator.main' No config file set by ANSIBLE_NAVIGATOR_CONFIG
+2025-08-04T11:23:08.953924+00:00 DEBUG 'ansible_navigator.main' Looking in /home/student
+2025-08-04T11:23:08.953945+00:00 DEBUG 'ansible_navigator.main' Looking for '/home/student/.ansible-navigator.yml', '/home/student/.ansible-navigator.yaml' and '/home/student/.ansible-navigator.json'
+2025-08-04T11:23:08.953966+00:00 DEBUG 'ansible_navigator.main' Found 0: 
+2025-08-04T11:23:08.953987+00:00 DEBUG 'ansible_navigator.main' Looking in /home/student/dynamic_inventory_1
+2025-08-04T11:23:08.954009+00:00 DEBUG 'ansible_navigator.main' Looking for '/home/student/dynamic_inventory_1/ansible-navigator.yml', '/home/student/dynamic_inventory_1/ansible-navigator.yaml' and '/home/student/dynamic_inventory_1/ansible-navigator.json'
+2025-08-04T11:23:08.954029+00:00 DEBUG 'ansible_navigator.main' Found 0: 
+2025-08-04T11:23:08.954048+00:00 DEBUG 'ansible_navigator.main' All found 0: 
+2025-08-04T11:23:08.954068+00:00 DEBUG 'ansible_navigator.main' Using: None
+2025-08-04T11:23:08.954088+00:00 DEBUG 'ansible_navigator.main' No valid settings file found, using all default values for settings.
+2025-08-04T11:23:08.954108+00:00 DEBUG 'ansible_navigator.main' Command provided: 'inventory -i free-ldap.py --graph --ee ee-supported-rhel8 --pp missing -m stdout'
+2025-08-04T11:23:08.954140+00:00 DEBUG 'ansible_navigator.main' EE support disabled: using 'ansible --version' for 'ansible.cfg'
+2025-08-04T11:23:08.954161+00:00 DEBUG 'ansible_navigator.main' ansible --version stdout: 'ansible [core 2.13.4]
+  config file = /home/student/dynamic_inventory_1/ansible.cfg
+  configured module search path = ['/home/student/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /usr/lib/python3.9/site-packages/ansible
+  ansible collection location = /home/student/dynamic_inventory_1/collections:/usr/share/ansible/collections:/home/student/collections
+  executable location = /bin/ansible
+  python version = 3.9.7 (default, Sep 13 2021, 08:18:39) [GCC 8.5.0 20210514 (Red Hat 8.5.0-3)]
+  jinja version = 3.0.3
+  libyaml = True
+'
+2025-08-04T11:23:08.954190+00:00 DEBUG 'ansible_navigator.main' Completed post processing for ansible_runner_artifact_dir. (changed=False)
+2025-08-04T11:23:08.954221+00:00 DEBUG 'ansible_navigator.main' Completed post processing for ansible_runner_rotate_artifacts_count. (changed=False)
+2025-08-04T11:23:08.954241+00:00 DEBUG 'ansible_navigator.main' Completed post processing for ansible_runner_timeout. (changed=False)
+2025-08-04T11:23:08.954261+00:00 DEBUG 'ansible_navigator.main' Completed post processing for cmdline. (changed=False)
+2025-08-04T11:23:08.954281+00:00 DEBUG 'ansible_navigator.main' Completed post processing for collection_doc_cache_path. (changed=False)
+2025-08-04T11:23:08.954301+00:00 DEBUG 'ansible_navigator.main' Completed post processing for container_engine. (changed=True)
+2025-08-04T11:23:08.954320+00:00 DEBUG 'ansible_navigator.main'  before: 'auto'
+2025-08-04T11:23:08.954340+00:00 DEBUG 'ansible_navigator.main'  after: 'podman'
+2025-08-04T11:23:08.954359+00:00 DEBUG 'ansible_navigator.main' Completed post processing for container_options. (changed=False)
+2025-08-04T11:23:08.954379+00:00 DEBUG 'ansible_navigator.main' Completed post processing for display_color. (changed=False)
+2025-08-04T11:23:08.954398+00:00 INFO 'ansible_navigator.main' ansible-playbook found at /bin/ansible-playbook
+2025-08-04T11:23:08.954418+00:00 DEBUG 'ansible_navigator.main' Completed post processing for execution_environment. (changed=False)
+2025-08-04T11:23:08.954437+00:00 DEBUG 'ansible_navigator.main' Completed post processing for execution_environment_image. (changed=False)
+2025-08-04T11:23:08.954456+00:00 DEBUG 'ansible_navigator.main' Completed post processing for help_builder. (changed=False)
+2025-08-04T11:23:08.954475+00:00 DEBUG 'ansible_navigator.main' Completed post processing for help_config. (changed=False)
+2025-08-04T11:23:08.954495+00:00 DEBUG 'ansible_navigator.main' Completed post processing for help_doc. (changed=False)
+2025-08-04T11:23:08.954514+00:00 DEBUG 'ansible_navigator.main' Completed post processing for help_inventory. (changed=False)
+2025-08-04T11:23:08.954533+00:00 DEBUG 'ansible_navigator.main' Completed post processing for help_playbook. (changed=False)
+2025-08-04T11:23:08.954552+00:00 DEBUG 'ansible_navigator.main' Completed post processing for images_details. (changed=False)
+2025-08-04T11:23:08.954571+00:00 DEBUG 'ansible_navigator.main' Completed post processing for inventory. (changed=True)
+2025-08-04T11:23:08.954591+00:00 DEBUG 'ansible_navigator.main'  before: '[['free-ldap.py']]'
+2025-08-04T11:23:08.954610+00:00 DEBUG 'ansible_navigator.main'  after: '['/home/student/dynamic_inventory_1/free-ldap.py']'
+2025-08-04T11:23:08.954634+00:00 DEBUG 'ansible_navigator.main' Completed post processing for inventory_column. (changed=False)
+2025-08-04T11:23:08.954662+00:00 DEBUG 'ansible_navigator.main' Completed post processing for log_file. (changed=False)
+2025-08-04T11:23:08.954688+00:00 DEBUG 'ansible_navigator.main' Completed post processing for pass_environment_variable. (changed=False)
+2025-08-04T11:23:08.954713+00:00 DEBUG 'ansible_navigator.main' Completed post processing for playbook. (changed=False)
+2025-08-04T11:23:08.954741+00:00 DEBUG 'ansible_navigator.main' Completed post processing for playbook_artifact_replay. (changed=False)
+2025-08-04T11:23:08.954768+00:00 DEBUG 'ansible_navigator.main' Completed post processing for playbook_artifact_save_as. (changed=False)
+2025-08-04T11:23:08.954789+00:00 DEBUG 'ansible_navigator.main' Completed post processing for plugin_name. (changed=False)
+2025-08-04T11:23:08.954808+00:00 DEBUG 'ansible_navigator.main' Completed post processing for pull_arguments. (changed=False)
+2025-08-04T11:23:08.954831+00:00 DEBUG 'ansible_navigator.main' Completed post processing for set_environment_variable. (changed=False)
+2025-08-04T11:23:08.954851+00:00 DEBUG 'ansible_navigator.main' Completed post processing for settings_effective. (changed=False)
+2025-08-04T11:23:08.954870+00:00 DEBUG 'ansible_navigator.main' Completed post processing for settings_sample. (changed=False)
+2025-08-04T11:23:08.954890+00:00 DEBUG 'ansible_navigator.main' Completed post processing for settings_schema. (changed=False)
+2025-08-04T11:23:08.954909+00:00 DEBUG 'ansible_navigator.main' Completed post processing for settings_sources. (changed=False)
+2025-08-04T11:23:08.954928+00:00 DEBUG 'ansible_navigator.main' Completed post processing for time_zone. (changed=False)
+2025-08-04T11:23:08.954947+00:00 DEBUG 'ansible_navigator.main' Completed post processing for execution_environment_volume_mounts. (changed=False)
+2025-08-04T11:23:08.954966+00:00 DEBUG 'ansible_navigator.main' Completed post processing for mode. (changed=False)
+2025-08-04T11:23:08.954990+00:00 WARNING 'ansible_navigator.main' Configuration errors encountered, rolling back to previous configuration.
+2025-08-04T11:23:08.955010+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: ansible_runner_artifact_dir = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.955029+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: ansible_runner_rotate_artifacts_count = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.955049+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: ansible_runner_timeout = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.955068+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: app = 'inventory' (str/Command line)
+2025-08-04T11:23:08.955088+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: cmdline = '['--graph']' (list/Command line)
+2025-08-04T11:23:08.955107+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: collection_doc_cache_path = '/home/student/.cache/ansible-navigator/collection_doc_cache.db' (str/Defaults)
+2025-08-04T11:23:08.955137+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: config = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.955160+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: container_engine = 'podman' (str/Automatically determined)
+2025-08-04T11:23:08.955180+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: container_options = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.955199+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: display_color = 'True' (bool/Defaults)
+2025-08-04T11:23:08.955229+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: editor_command = 'vi +{line_number} {filename}' (str/Defaults)
+2025-08-04T11:23:08.955248+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: editor_console = 'True' (bool/Defaults)
+2025-08-04T11:23:08.955267+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: exec_command = '/bin/bash' (str/Defaults)
+2025-08-04T11:23:08.955286+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: exec_shell = 'True' (bool/Defaults)
+2025-08-04T11:23:08.955306+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: execution_environment = 'ee-supported-rhel8' (str/Command line)
+2025-08-04T11:23:08.955325+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: execution_environment_image = 'registry.redhat.io/ansible-automation-platform-22/ee-supported-rhel8:latest' (str/Defaults)
+2025-08-04T11:23:08.955344+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: execution_environment_volume_mounts = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.955363+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: help_builder = 'False' (bool/Defaults)
+2025-08-04T11:23:08.955382+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: help_config = 'False' (bool/Defaults)
+2025-08-04T11:23:08.955401+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: help_doc = 'False' (bool/Defaults)
+2025-08-04T11:23:08.955420+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: help_inventory = 'False' (bool/Defaults)
+2025-08-04T11:23:08.955442+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: help_playbook = 'False' (bool/Defaults)
+2025-08-04T11:23:08.955462+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: images_details = '['everything']' (list/Defaults)
+2025-08-04T11:23:08.955481+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: inventory = '['/home/student/dynamic_inventory_1/free-ldap.py']' (list/Command line)
+2025-08-04T11:23:08.955500+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: inventory_column = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.955519+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: lint_config = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.955538+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: lintables = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.955557+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: log_append = 'True' (bool/Defaults)
+2025-08-04T11:23:08.955576+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: log_file = '/home/student/dynamic_inventory_1/ansible-navigator.log' (str/Defaults)
+2025-08-04T11:23:08.955595+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: log_level = 'warning' (str/Defaults)
+2025-08-04T11:23:08.955614+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: mode = 'stdout' (str/Command line)
+2025-08-04T11:23:08.955633+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: osc4 = 'True' (bool/Defaults)
+2025-08-04T11:23:08.955652+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: pass_environment_variable = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.955671+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: playbook = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.955689+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: playbook_artifact_enable = 'True' (bool/Defaults)
+2025-08-04T11:23:08.955709+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: playbook_artifact_replay = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.955727+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: playbook_artifact_save_as = '{playbook_dir}/{playbook_name}-artifact-{time_stamp}.json' (str/Defaults)
+2025-08-04T11:23:08.955747+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: plugin_name = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.955766+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: plugin_type = 'module' (str/Defaults)
+2025-08-04T11:23:08.955785+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: pull_arguments = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.955804+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: pull_policy = 'missing' (str/Command line)
+2025-08-04T11:23:08.955823+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: set_environment_variable = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.955842+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: settings_effective = 'False' (bool/Defaults)
+2025-08-04T11:23:08.955861+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: settings_sample = 'False' (bool/Defaults)
+2025-08-04T11:23:08.955880+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: settings_schema = 'json' (str/Defaults)
+2025-08-04T11:23:08.955899+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: settings_sources = 'False' (bool/Defaults)
+2025-08-04T11:23:08.955918+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: time_zone = 'UTC' (str/Defaults)
+2025-08-04T11:23:08.955938+00:00 DEBUG 'ansible_navigator.main' Prior to rollback: workdir = '/home/student/dynamic_inventory_1' (str/Defaults)
+2025-08-04T11:23:08.955957+00:00 DEBUG 'ansible_navigator.main' After rollback: ansible_runner_artifact_dir = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.955976+00:00 DEBUG 'ansible_navigator.main' After rollback: ansible_runner_rotate_artifacts_count = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.955995+00:00 DEBUG 'ansible_navigator.main' After rollback: ansible_runner_timeout = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956015+00:00 DEBUG 'ansible_navigator.main' After rollback: app = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956038+00:00 DEBUG 'ansible_navigator.main' After rollback: cmdline = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956058+00:00 DEBUG 'ansible_navigator.main' After rollback: collection_doc_cache_path = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956078+00:00 DEBUG 'ansible_navigator.main' After rollback: config = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956097+00:00 DEBUG 'ansible_navigator.main' After rollback: container_engine = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956116+00:00 DEBUG 'ansible_navigator.main' After rollback: container_options = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956146+00:00 DEBUG 'ansible_navigator.main' After rollback: display_color = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956166+00:00 DEBUG 'ansible_navigator.main' After rollback: editor_command = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956185+00:00 DEBUG 'ansible_navigator.main' After rollback: editor_console = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956212+00:00 DEBUG 'ansible_navigator.main' After rollback: exec_command = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956233+00:00 DEBUG 'ansible_navigator.main' After rollback: exec_shell = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956252+00:00 DEBUG 'ansible_navigator.main' After rollback: execution_environment = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956271+00:00 DEBUG 'ansible_navigator.main' After rollback: execution_environment_image = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956290+00:00 DEBUG 'ansible_navigator.main' After rollback: execution_environment_volume_mounts = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956310+00:00 DEBUG 'ansible_navigator.main' After rollback: help_builder = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956329+00:00 DEBUG 'ansible_navigator.main' After rollback: help_config = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956348+00:00 DEBUG 'ansible_navigator.main' After rollback: help_doc = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956367+00:00 DEBUG 'ansible_navigator.main' After rollback: help_inventory = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956387+00:00 DEBUG 'ansible_navigator.main' After rollback: help_playbook = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956405+00:00 DEBUG 'ansible_navigator.main' After rollback: images_details = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956425+00:00 DEBUG 'ansible_navigator.main' After rollback: inventory = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956444+00:00 DEBUG 'ansible_navigator.main' After rollback: inventory_column = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956463+00:00 DEBUG 'ansible_navigator.main' After rollback: lint_config = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956483+00:00 DEBUG 'ansible_navigator.main' After rollback: lintables = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956501+00:00 DEBUG 'ansible_navigator.main' After rollback: log_append = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956521+00:00 DEBUG 'ansible_navigator.main' After rollback: log_file = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956540+00:00 DEBUG 'ansible_navigator.main' After rollback: log_level = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956559+00:00 DEBUG 'ansible_navigator.main' After rollback: mode = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956578+00:00 DEBUG 'ansible_navigator.main' After rollback: osc4 = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956598+00:00 DEBUG 'ansible_navigator.main' After rollback: pass_environment_variable = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956616+00:00 DEBUG 'ansible_navigator.main' After rollback: playbook = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956635+00:00 DEBUG 'ansible_navigator.main' After rollback: playbook_artifact_enable = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956654+00:00 DEBUG 'ansible_navigator.main' After rollback: playbook_artifact_replay = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956677+00:00 DEBUG 'ansible_navigator.main' After rollback: playbook_artifact_save_as = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956697+00:00 DEBUG 'ansible_navigator.main' After rollback: plugin_name = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956716+00:00 DEBUG 'ansible_navigator.main' After rollback: plugin_type = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956735+00:00 DEBUG 'ansible_navigator.main' After rollback: pull_arguments = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956754+00:00 DEBUG 'ansible_navigator.main' After rollback: pull_policy = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956773+00:00 DEBUG 'ansible_navigator.main' After rollback: set_environment_variable = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956792+00:00 DEBUG 'ansible_navigator.main' After rollback: settings_effective = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956810+00:00 DEBUG 'ansible_navigator.main' After rollback: settings_sample = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956830+00:00 DEBUG 'ansible_navigator.main' After rollback: settings_schema = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956849+00:00 DEBUG 'ansible_navigator.main' After rollback: settings_sources = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956868+00:00 DEBUG 'ansible_navigator.main' After rollback: time_zone = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956887+00:00 DEBUG 'ansible_navigator.main' After rollback: workdir = 'Not set' (Constants/Not set)
+2025-08-04T11:23:08.956907+00:00 DEBUG 'ansible_navigator.main' Configuration rollback complete.
+2025-08-04T11:23:08.956926+00:00 DEBUG 'ansible_navigator.main' Collection doc cache not mounted
+2025-08-04T11:23:08.956964+00:00 WARNING 'ansible_navigator.main' Issues were found while applying the settings.
+2025-08-04T11:23:08.956988+00:00 INFO 'ansible_navigator.main' Command provided: 'inventory -i free-ldap.py --graph --ee ee-supported-rhel8 --pp missing -m stdout'
+2025-08-04T11:23:08.957012+00:00 ERROR 'ansible_navigator.main' The setting 'execution-environment' must be one of 'true' or 'false', but set as 'ee-supported-rhel8'. (Command line)
+2025-08-04T11:23:08.957035+00:00 INFO 'ansible_navigator.main' Try again with '--ee true' or '--ee false'
+2025-08-04T11:23:08.957056+00:00 INFO 'ansible_navigator.main' Configuration failed, using default log file location. (/home/student/dynamic_inventory_1/ansible-navigator.log) Log level set to debug
+2025-08-04T11:23:08.957077+00:00 INFO 'ansible_navigator.main' Review the hints and log file to see what went wrong.
